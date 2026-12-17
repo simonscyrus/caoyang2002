@@ -273,8 +273,8 @@ url = "mailto:reggiesimons2cy@gmail.com"
 [[contacts]]
 name = "GitHub"
 icon = "fa-github"
-value = "caoyang2002"
-url = "https://github.com/caoyang2002"
+value = "simonscyrus"
+url = "https://github.com/simonscyrus"
 
 [[contacts]]
 name = "X"

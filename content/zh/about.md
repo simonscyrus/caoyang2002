@@ -267,7 +267,7 @@ svg = '''<svg viewBox="0 0 100 100" fill="currentColor">
   <circle cx="70" cy="78" r="3"/>
   <polyline points="62,22 68,16 74,22" stroke="currentColor" stroke-width="2" fill="none"/>
 </svg>'''
-# url = "https://github.com/caoyang2002/huayucbec"    # 项目地址
+# url = "https://github.com/simonscyrus/huayucbec"    # 项目地址
 intro = "HuaYuCBEC 面向跨境电商运营，提供从 Chrome 插件采集、选品库筛选、SPU/SKU 商品管理、CSV/XLSX 导入导出、数据分析到 SHEIN 店铺授权的完整闭环，所有业务数据按用户隔离。"
 [projects.star]
 situation = "跨境电商选品与商品运营链路分散，采集、选品、商品管理和数据分析缺少统一入口"
@@ -391,8 +391,8 @@ url = "mailto:reggiesimons2cy@gmail.com"
 [[contacts]]
 name = "GitHub"
 icon = "fa-github"
-value = "caoyang2002"
-url = "https://github.com/caoyang2002"
+value = "simonscyrus"
+url = "https://github.com/simonscyrus"
 
 [[contacts]]
 name = "博客"

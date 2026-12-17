@@ -19,7 +19,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 下面介绍以下我开发的项目（开发完成、正在开发、终止开发）
 
-## [SimpleResume](https://github.com/caoyang2002/SimpleResume)
+## [SimpleResume](https://github.com/simonscyrus/SimpleResume)
 
 `前端`  `Vue`  `TypeScript` `实用工具`
 
@@ -29,7 +29,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Focus Edit](https://github.com/caoyang2002/FocusEdit)
+## [Focus Edit](https://github.com/simonscyrus/FocusEdit)
 
 `桌面`  `Qt`  `C++` `视频剪辑`
 
@@ -37,7 +37,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Rysigy](https://github.com/caoyang2002/Rysigy)
+## [Rysigy](https://github.com/simonscyrus/Rysigy)
 
 `命令行`  `C++`  `练习项目`
 
@@ -45,7 +45,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Freqtrade Binance](https://github.com/caoyang2002/freqtrade-binance) 
+## [Freqtrade Binance](https://github.com/simonscyrus/freqtrade-binance) 
 
 `命令行`  `Python`  `实用工具`
 
@@ -53,15 +53,15 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [zed-move-aptos](https://github.com/caoyang2002/zed-move-aptos)
+## [zed-move-aptos](https://github.com/simonscyrus/zed-move-aptos)
 
 `插件`  `Zed`  `JavaScript`  `move-lang`  `ast`  
 
-这是一个 Zed 插件，使用 js 开发，并配套开发了 [tree-sitter-move-aptos](https://github.com/caoyang2002/tree-sitter-move-aptos) 来检查语法。
+这是一个 Zed 插件，使用 js 开发，并配套开发了 [tree-sitter-move-aptos](https://github.com/simonscyrus/tree-sitter-move-aptos) 来检查语法。
 
 
 
-## [Share Anything](https://github.com/caoyang2002/ShareAnything)
+## [Share Anything](https://github.com/simonscyrus/ShareAnything)
 
 `前端`  `TypeScript`  `React` `实用工具`
 
@@ -69,7 +69,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Ohoh Quote System](https://github.com/caoyang2002/ohoh-quote-system)
+## [Ohoh Quote System](https://github.com/simonscyrus/ohoh-quote-system)
 
 `前端`  `TypeScript` `React`  `实用工具`
 
@@ -77,7 +77,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Paint3D](https://github.com/caoyang2002/Paint3D)
+## [Paint3D](https://github.com/simonscyrus/Paint3D)
 
 `移动端`  `Swift` `练习项目`
 
@@ -85,7 +85,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [laoxiao tools](https://github.com/caoyang2002/laoxiao_tools)
+## [laoxiao tools](https://github.com/simonscyrus/laoxiao_tools)
 
 `桌面端` `Rust`  `egui`  `实用工具`
 
@@ -93,7 +93,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [MarkdownEditor_Synology](https://github.com/caoyang2002/MarkdownEditor_Synology) 
+## [MarkdownEditor_Synology](https://github.com/simonscyrus/MarkdownEditor_Synology) 
 
 `群晖套件`  `js`  `练习项目`
 
@@ -101,7 +101,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [dnbExample](https://github.com/caoyang2002/dnbExample) 
+## [dnbExample](https://github.com/simonscyrus/dnbExample) 
 
 `全栈` `Swiift` `Go` `TypeScript` `React` `社区项目`
 
@@ -109,7 +109,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [wuxiang-map](https://github.com/caoyang2002/wuxiang-map)
+## [wuxiang-map](https://github.com/simonscyrus/wuxiang-map)
 
 `前端`  `TypeScript` `React`  `Echart`  `社区项目`
 
@@ -117,7 +117,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [hugo-focus](https://github.com/caoyang2002/hugo-focus) 
+## [hugo-focus](https://github.com/simonscyrus/hugo-focus) 
 
 `主题`  `Hugo`
 
@@ -125,7 +125,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [whatisblockchain](https://github.com/caoyang2002/whatisblockchain)
+## [whatisblockchain](https://github.com/simonscyrus/whatisblockchain)
 
 `前端`  `React` `TypeScript`
 
@@ -133,7 +133,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [W3Bot](https://github.com/caoyang2002/W3Bot)
+## [W3Bot](https://github.com/simonscyrus/W3Bot)
 
 `微信`  `Python` 
 
@@ -141,13 +141,13 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [sort-cat](https://github.com/caoyang2002/sort-cat) 
+## [sort-cat](https://github.com/simonscyrus/sort-cat) 
 
 `前端`  `React` `TypeScript` `练习项目`
 
 
 
-## [movelgo](https://github.com/caoyang2002/movelgo)
+## [movelgo](https://github.com/simonscyrus/movelgo)
 
 `全栈`  `React` `TypeScript`
 
@@ -155,7 +155,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [chyraw_food_website](https://github.com/caoyang2002/chyraw_food_website)
+## [chyraw_food_website](https://github.com/simonscyrus/chyraw_food_website)
 
 `前端` `Vue` `JavaScript`
 
@@ -163,7 +163,7 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [chyraw_labs](https://github.com/caoyang2002/chyraw_labs)
+## [chyraw_labs](https://github.com/simonscyrus/chyraw_labs)
 
 `前端`  `React` `TypeScript`
 
@@ -171,13 +171,13 @@ description = "本文展示作者自2022年以来的十余个编程项目，涵�
 
 
 
-## [Typora-Themes-Thompsgo](https://github.com/caoyang2002/Typora-Themes-Thompsgo) 
+## [Typora-Themes-Thompsgo](https://github.com/simonscyrus/Typora-Themes-Thompsgo) 
 
 `主题`  `Typora 主题` `CSS`
 
 Typora 主题
 
-### [qoobk](https://github.com/caoyang2002/qoobk)
+### [qoobk](https://github.com/simonscyrus/qoobk)
 
 `后端`  `Java`
 

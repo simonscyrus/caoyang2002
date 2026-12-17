@@ -18,7 +18,7 @@ aliases = ["/post/2025/01/hugo-focus-info/"]
 
 这是一个专注于编程的 Hugo 博客主题。
 
-参考了我此前为 `Typora` 开发的 [`Thompsgo` 主题](https://github.com/caoyang2002/Typora-Themes-Thompsgo)
+参考了我此前为 `Typora` 开发的 [`Thompsgo` 主题](https://github.com/simonscyrus/Typora-Themes-Thompsgo)
 
 # 二、特性
 

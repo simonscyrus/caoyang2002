@@ -16,7 +16,7 @@ aliases = ["/post/2024/02/quartz/"]
 
 # 下载
 ```bash
-git clone https://github.com/caoyang2002/quartz-obsidian-webside.git
+git clone https://github.com/simonscyrus/quartz-obsidian-webside.git
 cd quartz-obsidian-webside
 npm i
 npx quartz build --serve

@@ -132,7 +132,7 @@ cd demo
 # 初始化 git 仓库
 git init
 # 添加 git 子模块（主题）
-git submodule add https://github.com/caoyang2002/hugo-zero.git themes/hugo-zero
+git submodule add https://github.com/simonscyrus/hugo-zero.git themes/hugo-zero
 ```
 
 ## 在 `config.toml` 里添加一行：

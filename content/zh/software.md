@@ -3,7 +3,7 @@ title = "软件工程探索者"
 layout = "software"
 bio = "探索软件工程的无限可能，连接全球开发者社区"
 email = "reggiesimons2cy@gmail.com"
-github = "github.com/caoyang2002"
+github = "github.com/simonscyrus"
 
 [[actions]]
 name = "查看专题"

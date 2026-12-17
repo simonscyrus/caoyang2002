@@ -108,25 +108,25 @@ The following are representative projects categorized by field. Click on the nam
 
 | Project | Description | Tech Tags | Status / Link |
 | :--- | :--- | :--- | :--- |
-| **🚀 [SimpleResume](https://github.com/caoyang2002/SimpleResume)** | A tool to quickly generate resumes via forms without memorizing syntax, offering multiple templates. | `Vue` `TypeScript` `Frontend` `Utility` | **[Live Demo](https://ohohresume.vercel.app/)** |
-| **🛠️ [laoxiao_tools](https://github.com/caoyang2002/laoxiao_tools)** | A desktop tool developed for a friend to efficiently convert specially formatted text into tables. | `Rust` `egui` `Desktop` | Completed |
-| **💎 [hugo-focus](https://github.com/caoyang2002/hugo-focus)** | A clean and efficient Hugo blog theme, also the theme powering my personal website. | `Hugo` `Theme` | **[My Website](https://caoyang2002.vercel.app)** |
-| **⚙️ [Focus Edit](https://github.com/caoyang2002/FocusEdit)** | A Qt-based video editing software with completed video import and basic playback features. | `C++` `Qt` `Desktop` | In Development |
-| **🔌 [zed-move-aptos](https://github.com/caoyang2002/zed-move-aptos)** | A Zed editor plugin providing syntax highlighting and checking for the Move language (Aptos). | `JavaScript` `Zed Plugin` `move-lang` | With [Parser](https://github.com/caoyang2002/tree-sitter-move-aptos) |
-| **🌐 [chyraw_food_website](https://github.com/caoyang2002/chyraw_food_website)** | Official website developed for a food company. | `Vue` `JavaScript` `Frontend` | Live |
-| **🤖 [W3Bot](https://github.com/caoyang2002/W3Bot)** | A Python-based WeChat robot capable of intelligent Q&A. | `Python` `WeChat` | Completed |
+| **🚀 [SimpleResume](https://github.com/simonscyrus/SimpleResume)** | A tool to quickly generate resumes via forms without memorizing syntax, offering multiple templates. | `Vue` `TypeScript` `Frontend` `Utility` | **[Live Demo](https://ohohresume.vercel.app/)** |
+| **🛠️ [laoxiao_tools](https://github.com/simonscyrus/laoxiao_tools)** | A desktop tool developed for a friend to efficiently convert specially formatted text into tables. | `Rust` `egui` `Desktop` | Completed |
+| **💎 [hugo-focus](https://github.com/simonscyrus/hugo-focus)** | A clean and efficient Hugo blog theme, also the theme powering my personal website. | `Hugo` `Theme` | **[My Website](https://caoyang2002.vercel.app)** |
+| **⚙️ [Focus Edit](https://github.com/simonscyrus/FocusEdit)** | A Qt-based video editing software with completed video import and basic playback features. | `C++` `Qt` `Desktop` | In Development |
+| **🔌 [zed-move-aptos](https://github.com/simonscyrus/zed-move-aptos)** | A Zed editor plugin providing syntax highlighting and checking for the Move language (Aptos). | `JavaScript` `Zed Plugin` `move-lang` | With [Parser](https://github.com/simonscyrus/tree-sitter-move-aptos) |
+| **🌐 [chyraw_food_website](https://github.com/simonscyrus/chyraw_food_website)** | Official website developed for a food company. | `Vue` `JavaScript` `Frontend` | Live |
+| **🤖 [W3Bot](https://github.com/simonscyrus/W3Bot)** | A Python-based WeChat robot capable of intelligent Q&A. | `Python` `WeChat` | Completed |
 
 <details>
 <summary><b>View More Projects (Click to Expand)</b></summary>
 
 | Project | Description | Tech Tags | Status |
 | :--- | :--- | :--- | :--- |
-| [Share Anything](https://github.com/caoyang2002/ShareAnything) | A file-sharing tool similar to Code Share. | `React` `TypeScript` | Completed |
-| [movelgo](https://github.com/caoyang2002/movelgo) | An online Integrated Development Environment (IDE). | `React` `TypeScript` `Full-Stack` | Discontinued |
-| [dnbExample](https://github.com/caoyang2002/dnbExample) | A community full-stack project with Airbnb-like functionality. | `Swift` `Go` `React` | Stalled |
-| [Paint3D](https://github.com/caoyang2002/Paint3D) | An iPad painting app exploring realistic pigment mixing effects. | `Swift` `Mobile` | Exploration Ended |
-| [Freqtrade Binance](https://github.com/caoyang2002/freqtrade-binance) | A quantitative trading program based on Python. | `Python` | Strategy Failed, Abandoned |
-| [Rysigy](https://github.com/caoyang2002/Rysigy) | A version control tool practice project developed with C++ and imGui. | `C++` | Practice Project, Terminated |
+| [Share Anything](https://github.com/simonscyrus/ShareAnything) | A file-sharing tool similar to Code Share. | `React` `TypeScript` | Completed |
+| [movelgo](https://github.com/simonscyrus/movelgo) | An online Integrated Development Environment (IDE). | `React` `TypeScript` `Full-Stack` | Discontinued |
+| [dnbExample](https://github.com/simonscyrus/dnbExample) | A community full-stack project with Airbnb-like functionality. | `Swift` `Go` `React` | Stalled |
+| [Paint3D](https://github.com/simonscyrus/Paint3D) | An iPad painting app exploring realistic pigment mixing effects. | `Swift` `Mobile` | Exploration Ended |
+| [Freqtrade Binance](https://github.com/simonscyrus/freqtrade-binance) | A quantitative trading program based on Python. | `Python` | Strategy Failed, Abandoned |
+| [Rysigy](https://github.com/simonscyrus/Rysigy) | A version control tool practice project developed with C++ and imGui. | `C++` | Practice Project, Terminated |
 
 </details>
 
@@ -135,8 +135,8 @@ The following are representative projects categorized by field. Click on the nam
 ## 📊 GitHub Stats Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=caoyang2002&show_icons=true&theme=vue&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caoyang2002&layout=compact&theme=vue&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=simonscyrus&show_icons=true&theme=vue&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=simonscyrus&layout=compact&theme=vue&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
 ---
@@ -150,5 +150,5 @@ The following are representative projects categorized by field. Click on the nam
 ---
 
 <p align="center">
-  <sub>Thanks for visiting! ✨ Profile Views: <img src="https://komarev.com/ghpvc/?username=caoyang2002&label=Profile%20Views&color=34C759&style=flat" alt="View Counter" /></sub>
+  <sub>Thanks for visiting! ✨ Profile Views: <img src="https://komarev.com/ghpvc/?username=simonscyrus&label=Profile%20Views&color=34C759&style=flat" alt="View Counter" /></sub>
 </p>

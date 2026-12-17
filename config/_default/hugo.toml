@@ -40,7 +40,7 @@ series = "series"
 
 # Giscus 评论系统配置
 [params.giscus]
-repo = 'caoyang2002/caoyang2002'
+repo = 'simonscyrus/caoyang2002'
 repoId = 'R_kgDONgnnzg'
 category = 'Announcements'
 categoryId = 'DIC_kwDONgnnzs4ClayH'
@@ -86,7 +86,7 @@ logo = "/site/logo/logo.jpg"
 
 # 社交媒体链接
 twitter = 'caoyang2002'
-github = 'caoyang2002'
+github = 'simonscyrus'
 instagram = 'caoyang2002'
 
 disablePostNavigation = false # 禁用文章导航

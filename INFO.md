@@ -107,7 +107,7 @@ Hugo会自动从 static/assets/post_images/my-article_001.png 提供文件
 ## 项目结构：
 
 ```
-caoyang2002/
+simonscyrus/
 ├── archetypes/
 ├── config/                   # 站点配置（_default + production）
 ├── content/
