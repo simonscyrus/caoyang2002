@@ -6,7 +6,7 @@ draft = false
 author = "simons"
 categories = ["设计", "用户体验"]
 tags = ["网站", "推荐", "技术"]
-description = "<no value>"
+description = "探讨让人上瘾的网站设计机制：即时反馈、变量奖励与沉没成本如何影响用户行为，以及如何在产品设计中理性使用这些机制。"
 aliases = ["/post/2026/11/some_website/"]
 +++
 

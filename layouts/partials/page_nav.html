@@ -1,0 +1,57 @@
+{{ with .Paginator }}
+<nav class="pagination-nav">
+    <div class="pagination-container">
+        {{ if .HasPrev }}
+        <a class="pagination-btn prev" href="{{ .Prev.URL }}"
+            >← {{ i18n "prev_page" }}</a
+        >
+        {{ end }}
+
+        <div class="pagination-numbers">
+            <!-- First page -->
+            <a
+                href="{{ .First.URL }}"
+                class="page-num {{ if eq .PageNumber 1 }}active{{ end }}"
+                >1</a
+            >
+
+            <!-- Show ellipsis if needed -->
+            {{ if gt .PageNumber 3 }}<span class="ellipsis">...</span>{{ end }}
+
+            {{ $paginator := . }}
+            {{ range $i, $pager := $paginator.Pagers }}
+                {{ if and (ge $pager.PageNumber (sub $paginator.PageNumber 1)) (le $pager.PageNumber (add $paginator.PageNumber 1)) }}
+                    {{ if and (gt $pager.PageNumber 1) (lt $pager.PageNumber $paginator.TotalPages) }}
+                    <a
+                        href="{{ $pager.URL }}"
+                        class="page-num {{ if eq $pager.PageNumber $paginator.PageNumber }}active{{ end }}"
+                    >
+                        {{ $pager.PageNumber }}
+                    </a>
+                    {{ end }}
+                {{ end }}
+            {{ end }}
+
+            <!-- Show ellipsis if needed -->
+            {{ if lt .PageNumber (sub .TotalPages 2) }}<span class="ellipsis">...</span>{{ end }}
+
+            <!-- Last page -->
+            {{ if gt .TotalPages 1 }}
+            <a
+                href="{{ .Last.URL }}"
+                class="page-num {{ if eq .PageNumber .TotalPages }}active{{ end }}"
+            >
+                {{ .TotalPages }}
+            </a>
+            {{ end }}
+        </div>
+
+        <!-- 显示下一页 -->
+        {{ if .HasNext }}
+        <a class="pagination-btn next" href="{{ .Next.URL }}"
+            >{{ i18n "next_page" }} →</a
+        >
+        {{ end }}
+    </div>
+</nav>
+{{ end }}

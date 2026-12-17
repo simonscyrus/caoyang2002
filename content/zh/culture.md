@@ -7,7 +7,7 @@ wechat = "thomelgo"
 
 [[actions]]
 name = "典籍查阅"
-url = "/posts/culture"
+url = "/posts/culture/"
 target = "_self"
 
 [[actions]]

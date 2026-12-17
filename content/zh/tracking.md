@@ -1,4 +1,5 @@
 +++
+noindex = true
 date = '2023-01-20T14:52:39+08:00'
 draft = false
 title = '记录'

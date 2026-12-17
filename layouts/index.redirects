@@ -1,0 +1,10 @@
+{{- /* Cloudflare Pages _redirects：旧别名 301 + 历史路径 301 */ -}}
+{{- range .Site.AllPages }}
+  {{- $page := . }}
+  {{- range .Aliases }}
+{{ . }} {{ $page.RelPermalink }} 301
+  {{- end }}
+{{- end }}
+{{- range site.Data.redirects.redirects }}
+{{ .from }} {{ .to }} 301
+{{- end }}

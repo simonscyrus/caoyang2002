@@ -22,8 +22,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="description" content="{{ with .Params.bio }}{{ . }}{{ else }}{{ .Site.Params.subtitle | default .Site.Title }}{{ end }}" />
     <title>{{ .Title }} | {{ .Site.Title }}</title>
+    {{ partial "seo/meta.html" . }}
     {{ if and $zhURL $enURL }}
     <link rel="alternate" hreflang="zh-CN" href="{{ $zhURL | absURL }}" />
     <link rel="alternate" hreflang="en" href="{{ $enURL | absURL }}" />

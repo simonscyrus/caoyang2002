@@ -105,8 +105,20 @@ direction = "ltr" # 支持从右到左的语言排版
 [params.contact]
 email = 'reggiesimons2cy@gmail.com'
 
+# 生成 Cloudflare Pages _redirects（旧链接 301）
+[mediaTypes]
+[mediaTypes."text/netlify"]
+delimiter = ""
+suffixes = [""]
+
+[outputFormats.REDIRECTS]
+mediaType = "text/netlify"
+baseName = "_redirects"
+isPlainText = true
+notAlternative = true
+
 [outputs]
-home = ["HTML", "RSS", "JSON"]
+home = ["HTML", "RSS", "JSON", "REDIRECTS"]
 
 [sitemap]
 changefreq = "monthly"

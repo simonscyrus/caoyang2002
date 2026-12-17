@@ -6,7 +6,7 @@ draft = false
 author = "simons"
 categories = ["设计", "视觉"]
 tags = ["创意", "技术", "工具"]
-description = "<no value>"
+description = "整理 Awwwards 等平台上的顶尖创意网站案例，适合寻找网页设计、视觉表现与交互灵感的设计师和开发者收藏参考。"
 aliases = ["/post/2026/11/awwwards_create/"]
 +++
 

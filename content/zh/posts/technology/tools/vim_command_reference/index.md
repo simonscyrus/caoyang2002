@@ -12,7 +12,7 @@ aliases = ["/post/2026/01/vim_refrence/"]
 
 - [Vim-cheatsheet - GitHub](https://github.com/chloneda/vim-cheatsheet) | [Vim-cheatsheet - Gitee](https://gitee.com/chloneda/vim-cheatsheet)
 - [Vim 官网](https://www.vim.org/) | [Vim GitHub](https://github.com/vim/vim) | [Vim 中文文档](http://vimcdoc.sourceforge.net/doc/help.html)
-- [Vim 跨平台配置文件 vimrc](./vimrc) | [Vim 体系化工具集](resources/vim-tools.md)
+- Vim 跨平台配置文件 vimrc | Vim 体系化工具集
 
 # 一、重复的威力
 
@@ -1495,7 +1495,7 @@ Vim 寄存器分类。
 :echo $HOME         # 输出用户 vimrc 配置文件位置，存放在用户主目录中
 ```
 
-在命令行模式下单个设置选项，且选项只在当前窗口生效（命令前记得加上 “:” ，在 **[vimrc 配置文件](./vimrc)** 中则不需要）。
+在命令行模式下单个设置选项，且选项只在当前窗口生效（命令前记得加上 “:” ，在 **vimrc 配置文件** 中则不需要）。
 
 ```bash
 :se[t][!]                    # 显示出所有与其默认值不同的选项，当 [!] 出现时，每个选项都显示在单独的行上
@@ -1594,7 +1594,7 @@ Vim 寄存器分类。
 |`<Tab>`|Tab 制表键||
 |`<CR>`|Enter 回车键||
 
-在 **[vimrc 配置文件](./vimrc)** 中可以批量设置选项，例如：
+在 **vimrc 配置文件** 中可以批量设置选项，例如：
 
 ```bash
 syntax              # 列出已经定义的语法项
@@ -1740,7 +1740,7 @@ Ex 模式             # 按 Q 字母键进入 Ex 模式，与命令行模式类�
 参数说明：
 
 - group：组名是可选项，用于分组管理多条自动命令。
-- event：[事件参数](resources/images/vim-events-type.jpg)，用于指明触发命令的一个或多个事件。
+- event：事件参数，用于指明触发命令的一个或多个事件。
 - pattern：限定针对符合匹配模式的文件执行命令。
 - nested：嵌套标记是可选项，用于允许嵌套自动命令。
 - command：指明需要执行的命令、函数或脚本。
@@ -1758,7 +1758,7 @@ Ex 模式             # 按 Q 字母键进入 Ex 模式，与命令行模式类�
 :h[elp] aug[roup]            # 查看自动命令组的帮助文档
 ```
 
-> 通过 :augroup 命令，可以将多个相关联的自动命令分组管理，以便于按组来查看或删除自动命令。例如以下命令，将 C 语言开发的相关自动命令，组织在 “cprogram” 组内。详情亦见 **[vimrc 配置文件](./vimrc)** 中的自动代码折叠。
+> 通过 :augroup 命令，可以将多个相关联的自动命令分组管理，以便于按组来查看或删除自动命令。例如以下命令，将 C 语言开发的相关自动命令，组织在 “cprogram” 组内。详情亦见 **vimrc 配置文件** 中的自动代码折叠。
 
 ```bash
 :augroup cprograms
@@ -1895,7 +1895,7 @@ Ctrl+{char}         # 作为控制字符输入的 {char}；即按住 Ctrl 键再
 
 # 四十一、按键说明
 
-> 下面这些按键的名称文档里会用到。它们也可以用在 :map 映射命令里，详情参见 **[vimrc 配置文件](./vimrc)**。
+> 下面这些按键的名称文档里会用到。它们也可以用在 :map 映射命令里，详情参见 **vimrc 配置文件**。
 
 ```bash
 标识符               # 含义

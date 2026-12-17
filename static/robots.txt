@@ -1,3 +1,5 @@
-User-Agent: *
-Allow: *
-Disallow: /en/
+User-agent: *
+Allow: /
+
+# 站点地图
+Sitemap: https://simons.qzz.io/sitemap.xml

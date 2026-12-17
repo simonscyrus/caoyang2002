@@ -1,0 +1,74 @@
+redirects:
+  # 历史独立页面
+  - from: /en/
+    to: /en/about/
+  - from: /en/file_name/
+    to: /en/about/
+  - from: /about-delete/
+    to: /about/
+  - from: /about-dd/
+    to: /about/
+  - from: /about-hugo/
+    to: /about/
+  - from: /about-us/
+    to: /about/
+
+  # 旧 URL / 草稿页面
+  - from: /post/2024/12/resource/
+    to: /resources/
+  - from: /post/2024/12/resources/
+    to: /resources/
+  - from: /post/2026/11/way_emoji_from_jp~/
+    to: /post/2026/11/history_of_emoji/
+
+  # 旧一级专题目录 -> 新两级专题
+  - from: /posts/blockchain/
+    to: /posts/technology/emerging-tech/
+  - from: /posts/business-strategy/
+    to: /posts/business/strategy/
+  - from: /posts/computer/
+    to: /posts/technology/
+  - from: /posts/economics/
+    to: /posts/business/
+  - from: /posts/electronics/
+    to: /posts/technology/hardware/
+  - from: /posts/math/
+    to: /posts/science/
+  - from: /posts/notes/
+    to: /posts/
+  - from: /posts/other/
+    to: /posts/uncategorized/
+  - from: /posts/point/
+    to: /posts/
+  - from: /posts/products/
+    to: /posts/business/product/
+  - from: /posts/rocket/
+    to: /posts/technology/hardware/
+  - from: /posts/sociology/
+    to: /posts/science/social-science/
+  - from: /posts/software-programming/
+    to: /posts/technology/programming/
+  - from: /posts/software-tools-guide/
+    to: /posts/technology/tools/
+  - from: /posts/page/1/
+    to: /posts/
+
+  # 旧专题系列
+  - from: /series/%E4%BC%81%E4%B8%9A%E6%88%98%E7%95%A5%E4%B8%8E%E5%B8%82%E5%9C%BA%E7%AB%9E%E4%BA%89%E4%B8%93%E9%A2%98/
+    to: /posts/business/strategy/
+  - from: /series/%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF%E6%A0%B8%E5%BF%83%E9%A2%86%E5%9F%9F%E4%B8%93%E9%A2%98/
+    to: /posts/technology/hardware/
+  - from: /series/%E7%A4%BE%E4%BC%9A%E5%AD%A6%E6%A0%B8%E5%BF%83%E7%90%86%E8%AE%BA%E4%B8%8E%E7%A0%94%E7%A9%B6%E6%96%B9%E6%B3%95%E4%B8%93%E9%A2%98/
+    to: /posts/science/social-science/
+  - from: /series/%E7%BB%8F%E6%B5%8E%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%A0%B8%E5%BF%83%E9%A2%86%E5%9F%9F%E4%B8%93%E9%A2%98/
+    to: /posts/business/finance/
+  - from: /series/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%85%B7%E6%95%99%E7%A8%8B%E4%B8%8E%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5/
+    to: /posts/technology/tools/
+  - from: /series/%E8%BD%AF%E4%BB%B6%E5%BC%80%E5%8F%91%E4%B8%8E%E7%BC%96%E7%A8%8B%E6%8A%80%E6%9C%AF%E4%B8%93%E9%A2%98/
+    to: /posts/technology/programming/
+
+  # 旧一级分类
+  - from: /categories/%E4%BA%BA%E6%96%87/
+    to: /posts/culture/
+  - from: /categories/%E5%85%B6%E4%BB%96/
+    to: /posts/uncategorized/

@@ -1,0 +1,129 @@
+<!-- head.html 元数据 -->
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- title -->
+    <title>{{ if not .IsHome }}{{ .Title }} - {{ end }}{{ site.Title }}</title>
+
+    <!-- meta -->
+    <meta name="theme-color" />
+
+    {{- $site_author := or site.Params.name site.Title -}}
+    <meta name="author" content="{{ or .Params.author $site_author }}" />
+
+    <!-- SEO: description / robots / canonical -->
+    {{ partial "seo/meta.html" . }}
+
+    <!-- css & js -->
+    <script src="{{ `js/code-flag-handler.js` | relURL }}" defer></script>
+
+    {{/* 按加载顺序声明：color 必须第一，layout 并入统一合并 */}}
+    {{ $cssFiles := slice }}
+    {{ range slice "color" "main" "custom" "syntax" "code-handler" "prose" "layout" "pagination" "post-nav" "feedback" "comments" "header" "header-nav" "featured-scroll" "article-card" "article-card-compact" "image" }}
+        {{ with resources.Get (printf "css/%s.css" .) }}
+            {{ $cssFiles = $cssFiles | append . }}
+        {{ end }}
+    {{ end }}
+
+    {{ with $cssFiles }}
+        {{ $css := . | resources.Concat "bundle.css" | minify | fingerprint }}
+        <link
+            rel="stylesheet"
+            href="{{ $css.RelPermalink }}"
+            integrity="{{ $css.Data.Integrity }}"
+            crossorigin="anonymous"
+        />
+    {{ end }}
+
+    {{/* 图片灯箱脚本 */}}
+    {{ with resources.Get "js/image-lightbox.js" }}
+        {{ $lightbox := . | minify | fingerprint }}
+        <script src="{{ $lightbox.RelPermalink }}" integrity="{{ $lightbox.Data.Integrity }}" defer></script>
+    {{ end }}
+
+    <!-- dark icon -->
+    {{ $dark_icon := "theme.png" }}
+    {{ if site.Params.monoDarkIcon }}{{ $dark_icon = "theme.svg" }}{{ end }}
+    <link rel="preload" as="image" href="{{ $dark_icon | relURL }}" />
+
+    <!-- avatar -->
+    {{ $avatar_url := $.Scratch.Get "avatar_url" }}
+    {{ if $avatar_url }}
+    <link rel="preload" as="image" href="{{ $avatar_url }}" />
+    {{ end }}
+
+    <!-- social list -->
+    {{ range $.Scratch.Get "social_list" }}
+    <link rel="preload" as="image" href="{{ printf `%s.svg` . | relURL }}" />
+    {{ end }}
+
+    <!-- highlight js -->
+    {{ if and .IsPage (not site.Params.disableHLJS) }}
+    <!-- 引入 highlight.js CSS（本地） -->
+    <link
+        rel="stylesheet"
+        href="{{ "css/vendor/highlight/monokai.min.css" | relURL }}"
+    />
+
+    <script defer src="{{ "js/vendor/alpine.min.js" | relURL }}"></script>
+    <!-- 引入 highlight.js JS（本地） -->
+    <script
+        defer
+        src="{{ "js/vendor/highlight.min.js" | relURL }}"
+        onload="hljs.highlightAll()"
+    ></script>
+
+    <!-- KaTeX（本地） -->
+    <link rel="stylesheet" href="{{ "css/vendor/katex/katex.min.css" | relURL }}">
+    <script defer src="{{ "js/vendor/katex/katex.min.js" | relURL }}"></script>
+    <script defer src="{{ "js/vendor/katex/auto-render.min.js" | relURL }}"></script>
+
+    <!-- 自定义样式和脚本 -->
+    <!--<link rel="stylesheet" href="{{ "css/latex.css" | relURL }}">
+    <script defer src="{{ "js/latex.js" | relURL }}"></script>-->
+
+    <!-- 额外的语言支持（本地） -->
+    <script defer src="{{ "js/vendor/highlight-lisp.min.js" | relURL }}"></script>
+    <script defer src="{{ "js/vendor/highlight-sql.min.js" | relURL }}"></script>
+    {{ end }}
+
+    <!-- math -->
+    {{ if or .Params.math site.Params.math }}
+    {{ partial "math.html" . }}
+    {{ end }}
+
+    <!-- favicon -->
+    <link
+        rel="icon"
+        href="{{ site.Params.favicon | default `favicon.ico` | relURL }}"
+    />
+    <link
+        rel="apple-touch-icon"
+        href="{{ site.Params.appleTouchIcon | default `apple-touch-icon.png` | relURL }}"
+    />
+
+    <!-- generator -->
+    {{ hugo.Generator }}
+
+    <!-- production -->
+    {{ if or hugo.IsProduction (eq site.Params.env "production") }}
+    {{ template "_internal/google_analytics.html" . }}
+    {{ template "_internal/schema.html" . }}
+    {{ template "_internal/opengraph.html" . }}
+    {{ template "_internal/twitter_cards.html" . }}
+    <!-- RSS -->
+    {{ range .AlternativeOutputFormats }}
+    <link
+        rel="{{ .Rel }}"
+        type="{{ .MediaType.Type }}"
+        href="{{ .Permalink }}"
+        title="{{ site.Title }}"
+    />
+    {{ end }}
+    {{ end }}
+</head>

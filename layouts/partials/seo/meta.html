@@ -1,0 +1,45 @@
+{{- /* 统一的 SEO meta：description / robots / canonical */ -}}
+{{- $desc := "" -}}
+{{- with .Description -}}
+  {{- $desc = . -}}
+{{- end -}}
+{{- if or (eq $desc "") (eq $desc "<no value>") -}}
+  {{- with .Params.description -}}
+    {{- $desc = . -}}
+  {{- end -}}
+{{- end -}}
+{{- if or (eq $desc "") (eq $desc "<no value>") -}}
+  {{- with .Params.bio -}}
+    {{- $desc = . -}}
+  {{- end -}}
+{{- end -}}
+{{- if or (eq $desc "") (eq $desc "<no value>") -}}
+  {{- if .IsHome -}}
+    {{- $desc = site.Params.description | default (printf "%s - %s" site.Title (site.Params.subtitle | default "个人博客")) -}}
+  {{- else if eq .Kind "term" -}}
+    {{- $desc = printf "“%s”相关文章列表 - %s" .Title site.Title -}}
+  {{- else if eq .Kind "taxonomy" -}}
+    {{- $desc = printf "%s列表 - %s" .Title site.Title -}}
+  {{- else if and (eq .Kind "section") (gt (len .RegularPages) 0) -}}
+    {{- $desc = printf "%s专题文章列表 - %s" .Title site.Title -}}
+  {{- else if .Summary -}}
+    {{- $desc = .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 160 -}}
+  {{- else -}}
+    {{- $desc = site.Params.description | default (printf "%s - %s" site.Title (site.Params.subtitle | default "个人博客")) -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc = $desc | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160 -}}
+
+{{- $noindex := false -}}
+{{- if .Params.noindex -}}
+  {{- $noindex = true -}}
+{{- end -}}
+{{- if in (slice "taxonomy" "term") .Kind -}}
+  {{- $noindex = true -}}
+{{- end -}}
+{{- if and (eq .Kind "section") (eq (len .RegularPages) 0) (eq (len .Sections) 0) -}}
+  {{- $noindex = true -}}
+{{- end -}}
+<meta name="description" content="{{ $desc }}" />
+<meta name="robots" content="{{ if $noindex }}noindex, follow{{ else }}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{{ end }}" />
+<link rel="canonical" href="{{ .Permalink }}" />

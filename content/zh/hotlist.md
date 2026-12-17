@@ -1,4 +1,5 @@
 +++
+noindex = true
 title = "热搜"
 layout = "hotlist"
 baseUrl = "https://api.cenguigui.cn/api/juhe/hotlist.php?type="

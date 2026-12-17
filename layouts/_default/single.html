@@ -1,0 +1,184 @@
+{{ define "main" }}
+
+<!-- 文章页面 -->
+<article class="text-left">
+    <!-- 元数据 -->
+    <div class="mb-14 mt-8">
+        <h1 class="!my-0 pb-2.5">{{ .Title }}</h1>
+        {{ if ne .Type "page" }}
+        <div class="text-xs antialiased opacity-60">
+
+            <!-- 日期 -->
+            <time>
+                {{ .Date | default .Site.Params.defaults.date | time.Format
+                ":date_full"}}
+            </time>
+
+            <!-- 作者 -->
+            <span class="mx-1">&middot;</span>
+            <span>
+                {{ .Params.author | default .Site.Params.defaults.author }}
+            </span>
+            <!-- 字数统计 -->
+            <span class="mx-1">&middot;</span>
+
+            <span class="post-date">
+                {{ i18n "article_analyze_characters_before"}} {{ .WordCount }}
+                {{i18n "article_analyze_characters_behind"}} {{i18n "and"}} {{
+                i18n "article_analyze_reading_before"}} {{ .ReadingTime }}
+                {{i18n "article_analyze_reading_behind"}}
+            </span>
+
+            <!-- 标签 -->
+        </div>
+        {{ if .Params.tags }}
+
+        <span class="text-md antialiased opacity-60">
+            {{ range .Params.tags }} {{ $href := printf "%stags/%s/" (absURL "") (urlize .) }}
+            <a
+                href="{{ $href }}"
+                class="mb-2 ltr:mr-1.5 rtl:ml-1.5 px-3 py-1 rounded-lg no-underline bg-black/[3%] hover:bg-black/[6%] dark:bg-white/[8%] dark:hover:bg-white/[12%]"
+            >
+                {{ . }}
+            </a>
+            {{ end }}
+        </span>
+        {{ end }}
+        <!--  -->
+        {{ end }}
+    </div>
+
+    <section>{{ .Content }}</section>
+    <div class="flex flex-row items-center justify-center space-x-4">
+        <!-- 支持 -->
+        {{ if site.Params.Reward | default true }} {{ partial "reward.html" . }}
+        {{end}}
+        <!--分享按钮-->
+        {{ if .Params.showShare | default true }} {{ partial
+        "article-share.html" . }} {{ end }}
+    </div>
+
+    <!-- Post Nav -->
+    <!-- 上一页和下一页-->
+    {{ if not site.Params.disablePostNavigation }}<!---->
+    {{ $pages := where site.RegularPages "Type" "in" site.Params.mainSections }}<!---->
+    {{ if and (gt (len $pages) 1) (in $pages . ) }}
+    <!--class="flex overflow-hidden rounded-xl bg-black/5 text-lg leading-tight *:flex *:w-1/2 *:items-center *:p-5 *:font-medium *:no-underline dark:bg-white/10 *:hover:bg-black/5 dark:*:hover:bg-white/5"-->
+    <nav class="post-nav">
+        {{ with $pages.Next . }}
+        <a class="post-nav__link post-nav__prev" href="{{ .Permalink }}">
+            <span class="post-nav__icon-start">←</span>
+            <span class="post-nav__label">{{ .Name }}</span>
+        </a>
+        {{ end }}
+
+        <div class="post-nav__marquee">
+          <div class="post-nav__marquee-track">
+            <span class="post-nav__marquee-group">
+              <span>《{{ .Title }}》 by {{ .Site.Params.defaults.author }}</span>
+              <span>{{ .Site.Params.bio }}</span>
+            </span>
+            <span class="post-nav__marquee-group" aria-hidden="true">
+              <span>《{{ .Title }}》 by {{ .Site.Params.defaults.author }}</span>
+              <span>{{ .Site.Params.bio }}</span>
+            </span>
+          </div>
+        </div>
+
+        {{ with $pages.Prev . }}
+        <a class="post-nav__link post-nav__next" href="{{ .Permalink }}">
+            <span class="post-nav__label">{{ .Name }}</span>
+            <span class="post-nav__icon-end">→</span>
+        </a>
+        {{ end }}
+    </nav>
+    {{ end }}<!---->
+    {{ end }}
+
+    <!-- 反馈 -->
+    <div class="mt-12 rounded-xl" style="text-align: center">
+        {{ if site.Params.Feedback }} {{ partial "feedback.html" . }} {{end}}
+    </div>
+
+    <!-- 推荐阅读：优先取相同标签的文章，没有相同标签时回退到相同分类，最多 5 篇 -->
+    {{ $pool := where site.RegularPages "Type" "in" site.Params.mainSections }}
+    {{ $pool = where $pool "Permalink" "ne" .Permalink }}
+    {{ $tags := .Params.tags }}
+    {{ $cats := .Params.categories }}
+    {{ $related := slice }}
+    {{ if $tags }}
+        {{ $related = where $pool "Params.tags" "intersect" $tags }}
+    {{ end }}
+    {{ if eq (len $related) 0 }}
+        {{ if $cats }}
+            {{ $related = where $pool "Params.categories" "intersect" $cats }}
+        {{ end }}
+    {{ end }}
+    {{ if gt (len $related) 0 }}
+    {{ $related = sort $related "Date" "desc" }}
+    {{ $related = first 5 $related }}
+    <section class="recommended-posts" aria-labelledby="recommended-title">
+        <h2 class="recommended-posts__title" id="recommended-title">推荐阅读</h2>
+        <div class="recommended-posts__grid">
+            {{ range $related }}
+                {{ partial "list/article-card-compact.html" . }}
+            {{ end }}
+        </div>
+    </section>
+    {{ end }}
+
+    <!-- Disqus -->
+    {{ if and site.Config.Services.Disqus.Shortname (not (eq .Params.comments
+    false)) }}
+    <div class="mt-24 w-100rem" id="disqus_thread"></div>
+    <script>
+        const disqusShortname = "{{ site.Config.Services.Disqus.Shortname }}";
+        const script = document.createElement("script");
+        script.src = "https://" + disqusShortname + ".disqus.com/embed.js";
+        script.setAttribute("data-timestamp", +new Date());
+        document.head.appendChild(script);
+    </script>
+    {{ end }}
+
+    <!-- GraphComment -->
+    {{ if and site.Params.graphCommentId (not (eq .Params.comments false)) }}
+    <div class="mt-24" id="graphcomment"></div>
+    <script type="text/javascript">
+        var __semio__params = {
+            graphcommentId: "{{ site.Params.graphCommentId  }}",
+            behaviour: {
+                //  uid: "...",
+            },
+            // configure your variables here
+        };
+
+        function __semio__onload() {
+            __semio__gc_graphlogin(__semio__params);
+        }
+
+        (function () {
+            var gc = document.createElement("script");
+            gc.type = "text/javascript";
+            gc.async = true;
+            gc.onload = __semio__onload;
+            gc.defer = true;
+            gc.src =
+                "https://integration.graphcomment.com/gc_graphlogin.js?" +
+                Date.now();
+            (
+                document.getElementsByTagName("head")[0] ||
+                document.getElementsByTagName("body")[0]
+            ).appendChild(gc);
+        })();
+    </script>
+    {{ end }}
+
+    <!-- mermaid -->
+    {{- partial "mermaid.html" . -}}
+
+    <!-- giscus-->
+    {{- partial "comments.html" . -}}
+
+</article>
+
+{{ end }}

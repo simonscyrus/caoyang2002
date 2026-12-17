@@ -7,7 +7,7 @@ github = "github.com/caoyang2002"
 
 [[actions]]
 name = "查看专题"
-url = "/posts/programming/"
+url = "/posts/technology/programming/"
 target = "_self"
 
 [[actions]]

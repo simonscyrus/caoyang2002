@@ -7,7 +7,7 @@ wechat = "thomelgo"
 
 [[actions]]
 name = "查看专题"
-url = "/posts/hardware"
+url = "/posts/technology/hardware/"
 target = "_self"
 
 [[actions]]

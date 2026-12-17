@@ -9,6 +9,7 @@ paginatePath = 'page'
 # 反馈
 feedback = true
 email = 'reggiesimons2cy@gmail.com'
+description = '短松江月的个人博客，记录技术、设计、商业、科学与生活方面的思考与实践。'
 # 主题配置
 # 背景图片
 backgroundImage = ""
