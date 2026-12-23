@@ -6,6 +6,7 @@ author = "simons"
 type = "article"
 categories = ["商业", "产品"]
 tags = ["产品", "独立开发", "MVP", "需求分析"]
+weight = 1
 description = "刘小排总结独立开发者与创业者寻找产品 idea 的五种方法：从原生 idea、抄成功竞品并做差异化，到分析搜索关键词、承接付费定制需求，以及为什么生造 idea 成功率最低。"
 toc = true
 comments = true

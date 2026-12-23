@@ -6,7 +6,7 @@ categories = ["技术", "工具"]
 tags = ["Hugo", "静态网站生成器", "主题开发", "教程", "技术"]
 description = "一份详细的 Hugo 静态网站生成器主题创建教程，涵盖了从环境初始化、目录结构解析到主题配置与文章管理的完整流程，并提供主题使用方法。"
 title = 'Hugo 主题创建方法及简单说明'
-weight = 3
+weight = 0
 aliases = ["/post/2025/01/create_hugo_theme/"]
 +++
 

@@ -10,7 +10,7 @@ description = "Hugo-Focus 主题完整介绍：代码运行、Mermaid、数学�
 summary = "Hugo-Focus 主题的功能与语法手册，覆盖代码运行、图表、公式、图片、文字特效、组件与短代码。"
 mermaid = true  # 启用 mermaid
 codeRunners = true #启用运行代码
-weight = 2
+weight = 0
 aliases = ["/post/2025/01/hugo-focus-info/"]
 +++
 
