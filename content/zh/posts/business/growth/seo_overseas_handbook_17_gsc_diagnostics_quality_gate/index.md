@@ -1,5 +1,5 @@
 +++
-title = "17. GSC 三级诊断与页面质量门禁"
+title = "Google Search Console 诊断指南：机会词、掉量排查与页面质量门禁"
 date = 2026-12-24T05:56:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "Google Search Console", "数据分析", "诊断"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "Google Search Console 能回答什么、不能回答什么？本章讲解 GSC 总览、机会词、掉量与衰退的诊断方法，四级信号与需要警惕的异常信号，以及发布两周后的页面质量门禁与常用命令。"
-summary = "Google Search Console 能回答什么、不能回答什么？本章讲解 GSC 总览、机会词、掉量与衰退的诊断方法，四级信号与需要警惕的异常信号，以及发布两周后的页面质量门禁与常用命令。"
+description = "Google Search Console 能回答什么、不能回答什么？本文讲解 GSC 总览、机会词、掉量与衰退的诊断方法，四级信号与需要警惕的异常信号，以及发布两周后的页面质量门禁与常用命令。"
+summary = "Google Search Console 能回答什么、不能回答什么？本文讲解 GSC 总览、机会词、掉量与衰退的诊断方法，四级信号与需要警惕的异常信号，以及发布两周后的页面质量门禁与常用命令。"
 keywords = ["GSC", "Google Search Console", "曝光", "点击", "页面质量"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+Google Search Console 是 SEO 复盘最重要的免费数据源，但它只能告诉你“发生了什么”，不能直接解释“为什么”。本文讲解 GSC 总览、机会词、掉量与衰退的排查顺序、四级信号、危险信号组合，以及发布两周后的页面质量门禁。
 
 ## GSC 能回答什么
 
@@ -99,9 +101,11 @@ seo gsc ./gsc-export --brand 品牌词 --out research/gsc
 seo report . --period weekly
 ```
 
-下一章：GEO 与 AI 搜索。
+## 小结
 
----
+用 GSC 做诊断时，先看流量结构，再看单页和时间窗；发现掉量先排查部署、收录、canonical/robots/sitemap 和服务器，再评估 SERP 与内容衰退。把“曝光—点击—使用—付费”的页面门禁固定成每周复盘动作，才能从数据落到可执行的修改。
 
-上一篇：[16. 性能、Core Web Vitals 与移动端](/post/2026/12/seo_overseas_handbook_16_performance_cwv_mobile/) ｜ 下一篇：[18. AI 搜索如何引用你](/post/2026/12/seo_overseas_handbook_18_ai_search_geo/)
+**相关阅读**
 
+- [Core Web Vitals 优化指南：LCP、CLS、INP 与移动端体验](/post/2026/12/seo_overseas_handbook_16_performance_cwv_mobile/)
+- [GEO 入门：AI 搜索如何引用你的网站，以及该做哪些优化](/post/2026/12/seo_overseas_handbook_18_ai_search_geo/)

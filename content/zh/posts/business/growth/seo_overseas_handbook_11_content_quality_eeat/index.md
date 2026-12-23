@@ -1,5 +1,5 @@
 +++
-title = "11. 内容质量、AI 痕迹与 E-E-A-T"
+title = "内容质量门禁：识别 AI 痕迹、建立 E-E-A-T 与 Helpful Content 自检"
 date = 2026-12-24T06:08:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "内容质量", "E-E-A-T", "AI 内容"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "AI 生成内容并非不能用，但必须先过质量门禁。本章给出最低内容质量要求、常见 AI 痕迹与低质信号、Helpful Content 自检、E-E-A-T 建设方法，以及发布后两周的页面质量检查标准。"
-summary = "AI 生成内容并非不能用，但必须先过质量门禁。本章给出最低内容质量要求、常见 AI 痕迹与低质信号、Helpful Content 自检、E-E-A-T 建设方法，以及发布后两周的页面质量检查标准。"
+description = "AI 生成内容并非不能用，但必须先过质量门禁。本文给出最低内容质量要求、常见 AI 痕迹与低质信号、Helpful Content 自检、E-E-A-T 建设方法，以及发布后两周的页面质量检查标准。"
+summary = "AI 生成内容并非不能用，但必须先过质量门禁。本文给出最低内容质量要求、常见 AI 痕迹与低质信号、Helpful Content 自检、E-E-A-T 建设方法，以及发布后两周的页面质量检查标准。"
 keywords = ["内容质量", "AI 内容", "E-E-A-T", "Helpful Content", "SEO"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+AI 能快速生成内容，但搜索引擎和用户更在意内容有没有独特价值。本文给出一套可执行的内容质量门禁：各类型页面的最低字数、AI 痕迹检查、Helpful Content 自检、E-E-A-T 建设方法，以及发布两周后的页面质量判断标准。
 
 ## 最低质量门禁
 
@@ -88,9 +90,11 @@ YMYL（医疗/金融/法律/税务）按更高标准：参数版本、免责声�
 
 经验口径：1000 页工具站中 760 页拿到点击（76%），79 页“已抓取未索引”被视为质量待提升。比例不是标准，方法才是。
 
-下一章：结构化数据。
+## 小结
 
----
+内容质量不是“写得长”或“看起来专业”，而是能帮用户完成任务，并且比搜索结果前排多给一点独特信息。发布前逐项过最低质量门禁，发布两周后按 GSC 表现补内容或调整标题；达不到标准的页面宁可 noindex、合并或重写，也不要批量发布。
 
-上一篇：[10. 页面类型与意图映射](/post/2026/12/seo_overseas_handbook_10_page_types_search_intent/) ｜ 下一篇：[12. 结构化数据与富媒体结果](/post/2026/12/seo_overseas_handbook_12_structured_data/)
+**相关阅读**
 
+- [SEO 页面类型与搜索意图映射：工具页、对比页、榜单页模板](/post/2026/12/seo_overseas_handbook_10_page_types_search_intent/)
+- [结构化数据与富媒体结果：Schema.org、JSON-LD 与 GEO 的关系](/post/2026/12/seo_overseas_handbook_12_structured_data/)

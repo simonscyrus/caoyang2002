@@ -1,5 +1,5 @@
 +++
-title = "15. 抓取、索引与站点结构"
+title = "抓取、索引与站点结构：技术 SEO 排查指南"
 date = 2026-12-24T06:00:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "技术 SEO", "抓取索引", "站点结构"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "内容再好，抓取、索引或站点结构断了也白费。本章系统梳理 robots.txt、sitemap、canonical 与 noindex、状态码、JS 渲染、站点结构与技术审计，帮你排查页面为什么不被搜索引擎收录。"
-summary = "内容再好，抓取、索引或站点结构断了也白费。本章系统梳理 robots.txt、sitemap、canonical 与 noindex、状态码、JS 渲染、站点结构与技术审计，帮你排查页面为什么不被搜索引擎收录。"
+description = "内容再好，抓取、索引或站点结构断了也白费。本文系统梳理 robots.txt、sitemap、canonical 与 noindex、状态码、JS 渲染、站点结构与技术审计，帮你排查页面为什么不被搜索引擎收录。"
+summary = "内容再好，抓取、索引或站点结构断了也白费。本文系统梳理 robots.txt、sitemap、canonical 与 noindex、状态码、JS 渲染、站点结构与技术审计，帮你排查页面为什么不被搜索引擎收录。"
 keywords = ["抓取", "索引", "robots.txt", "sitemap", "canonical", "技术 SEO"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+内容写得再好，如果抓取、索引或站点结构出问题，流量也不会来。本文系统梳理技术 SEO 的核心环节：robots.txt、sitemap、canonical 与 noindex、HTTP 状态码、JS 渲染、站点结构和内链，并附可直接运行的审计命令。
 
 ## 三个层次
 
@@ -96,9 +98,11 @@ seo logs access.log --out research/logs
 seo migrate mapping.csv --out research/migrate
 ```
 
-下一章：性能与 Core Web Vitals。
+## 小结
 
----
+排查技术 SEO 时按“可抓取 → 可索引 → 可排名”的顺序逐层检查，比盲目改内容更有效。每次上线或改版后，用 `curl`、GSC 和 SEO 审计工具验证关键页面；发现软 404、错误 canonical、JS 隐藏正文等问题先修技术，再谈内容和外链。
 
-上一篇：[14. 程序化页面与新词](/post/2026/12/seo_overseas_handbook_14_programmatic_pages_new_terms/) ｜ 下一篇：[16. 性能、Core Web Vitals 与移动端](/post/2026/12/seo_overseas_handbook_16_performance_cwv_mobile/)
+**相关阅读**
 
+- [程序化 SEO 与新词机会：安全边界、规模门禁与上页节奏](/post/2026/12/seo_overseas_handbook_14_programmatic_pages_new_terms/)
+- [Core Web Vitals 优化指南：LCP、CLS、INP 与移动端体验](/post/2026/12/seo_overseas_handbook_16_performance_cwv_mobile/)

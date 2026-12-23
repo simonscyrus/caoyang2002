@@ -1,5 +1,5 @@
 +++
-title = "12. 结构化数据与富媒体结果"
+title = "结构化数据与富媒体结果：Schema.org、JSON-LD 与 GEO 的关系"
 date = 2026-12-24T06:06:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "结构化数据", "Schema", "富媒体"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "结构化数据是 SEO 的补充而非替代。本章讲清 Schema.org 的生成原则、常见类型与必填字段、JSON-LD 生成命令、富媒体结果资格、与 GEO 的关系及校验清单，帮助页面拿到更丰富的搜索展示。"
-summary = "结构化数据是 SEO 的补充而非替代。本章讲清 Schema.org 的生成原则、常见类型与必填字段、JSON-LD 生成命令、富媒体结果资格、与 GEO 的关系及校验清单，帮助页面拿到更丰富的搜索展示。"
+description = "结构化数据是 SEO 的补充而非替代。本文讲清 Schema.org 的生成原则、常见类型与必填字段、JSON-LD 生成命令、富媒体结果资格、与 GEO 的关系及校验清单，帮助页面拿到更丰富的搜索展示。"
+summary = "结构化数据是 SEO 的补充而非替代。本文讲清 Schema.org 的生成原则、常见类型与必填字段、JSON-LD 生成命令、富媒体结果资格、与 GEO 的关系及校验清单，帮助页面拿到更丰富的搜索展示。"
 keywords = ["结构化数据", "JSON-LD", "Schema", "富媒体结果", "SEO"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+结构化数据能让搜索引擎和 AI 更清楚地理解页面，但它只是补充，不是排名捷径。本文讲解 Schema.org 的生成原则、常见类型与必填字段、JSON-LD 生成命令、富媒体结果资格，以及结构化数据与 GEO 的关系和校验清单。
 
 ## 原则
 
@@ -79,9 +81,11 @@ AI 搜索主要依赖 SSR 文本 + 结构清晰 + 来源可验证；schema 是�
 - [ ] Rich Results Test 通过
 - [ ] 多语言 `inLanguage` 一致
 
-下一章：抓取、索引与站点结构。
+## 小结
 
----
+结构化数据的第一原则是“标记真实可见的内容”。只为页面确实包含的信息选择合适类型，不编造评分、评论、价格或作者；发布前用 Rich Results Test 验证 JSON-LD，并与页面可见内容逐项对照。做好内容与 SSR，再让 schema 做锦上添花。
 
-上一篇：[11. 内容质量、AI 痕迹与 E-E-A-T](/post/2026/12/seo_overseas_handbook_11_content_quality_eeat/) ｜ 下一篇：[13. 多语言与本地化](/post/2026/12/seo_overseas_handbook_13_multilingual_localization/)
+**相关阅读**
 
+- [内容质量门禁：识别 AI 痕迹、建立 E-E-A-T 与 Helpful Content 自检](/post/2026/12/seo_overseas_handbook_11_content_quality_eeat/)
+- [多语言 SEO 与本地化实战：URL 结构、hreflang、RTL 与本地关键词](/post/2026/12/seo_overseas_handbook_13_multilingual_localization/)

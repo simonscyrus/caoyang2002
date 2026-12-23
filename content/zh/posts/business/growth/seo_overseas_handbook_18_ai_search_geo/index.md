@@ -1,5 +1,5 @@
 +++
-title = "18. AI 搜索如何引用你"
+title = "GEO 入门：AI 搜索如何引用你的网站，以及该做哪些优化"
 date = 2026-12-24T05:54:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["GEO", "AI 搜索", "SEO", "出海"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "GEO（生成式引擎优化）关注的是用户问 AI 时，AI 会不会提到你。本章解释 AI 搜索与传统 SEO 的区别、AI 引用更看重哪些信号、主流平台差异、爬虫放行、GEO 页面清单与检查项。"
-summary = "GEO（生成式引擎优化）关注的是用户问 AI 时，AI 会不会提到你。本章解释 AI 搜索与传统 SEO 的区别、AI 引用更看重哪些信号、主流平台差异、爬虫放行、GEO 页面清单与检查项。"
+description = "GEO（生成式引擎优化）关注的是用户问 AI 时，AI 会不会提到你。本文解释 AI 搜索与传统 SEO 的区别、AI 引用更看重哪些信号、主流平台差异、爬虫放行、GEO 页面清单与检查项。"
+summary = "GEO（生成式引擎优化）关注的是用户问 AI 时，AI 会不会提到你。本文解释 AI 搜索与传统 SEO 的区别、AI 引用更看重哪些信号、主流平台差异、爬虫放行、GEO 页面清单与检查项。"
 keywords = ["GEO", "AI 搜索", "AI Overview", "引用", "SEO"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+越来越多用户直接问 AI，而不是只翻 Google 搜索结果。GEO（生成式引擎优化）关注的就是 AI 会不会理解、引用并推荐你的内容。本文解释 GEO 与传统 SEO 的区别、AI 引用更看重的信号、主流平台差异、爬虫放行规则和一份可执行的 GEO 页面清单。
 
 ## GEO 是什么
 
@@ -92,9 +94,11 @@ Docs / API：开发者和工具说明
 - 冒充官方/混淆品牌；
 - 把 AI 生成内容直接发布，不核对事实。
 
-下一章：答案先行、可摘录块与 llms.txt。
+## 小结
 
----
+GEO 不是另起一套捷径，而是把传统 SEO 的内容、技术、实体与信任做得更清晰：关键答案放进 SSR HTML，用定义、步骤、对比表、FAQ 和原创数据支撑，并积累第三方证据。先确保 AI 搜索爬虫能抓取，再逐项完成 GEO 检查，不要用关键词堆砌或机器软文代替真实内容。
 
-上一篇：[17. GSC 三级诊断与页面质量门禁](/post/2026/12/seo_overseas_handbook_17_gsc_diagnostics_quality_gate/) ｜ 下一篇：[19. 答案先行、可摘录块与 llms.txt](/post/2026/12/seo_overseas_handbook_19_answer_first_llms_txt/)
+**相关阅读**
 
+- [Google Search Console 诊断指南：机会词、掉量排查与页面质量门禁](/post/2026/12/seo_overseas_handbook_17_gsc_diagnostics_quality_gate/)
+- [GEO 内容优化：答案先行、可摘录块与 llms.txt 写法](/post/2026/12/seo_overseas_handbook_19_answer_first_llms_txt/)

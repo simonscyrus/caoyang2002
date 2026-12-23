@@ -1,5 +1,5 @@
 +++
-title = "附录 A：上线与发布检查清单"
+title = "海外工具站上线与发布检查清单：从需求验证到安全审计"
 date = 2026-12-24T05:26:00+08:00
 draft = false
 author = "simons"
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+这是一份可直接复制使用的海外工具站上线与发布检查清单，按需求验证、上线 Go/No-Go、站点审计、内容发布、AdSense、周报、安全和迁移八个环节整理成勾选项，适合在每次发布或阶段复盘前逐项核对。
 
 ## A1. 需求验证
 
@@ -143,7 +145,11 @@ seo migrate mapping.csv --out research/migrate
 - [ ] GSC 提交新 sitemap
 - [ ] 4 周监控 404/索引/流量
 
----
+## 小结
 
-上一篇：[31. 2026 年案例矩阵](/post/2026/12/seo_overseas_handbook_31_2026_case_matrix/) ｜ 下一篇：[附录 B：工具、模板与命令](/post/2026/12/seo_overseas_handbook_appendix_b_tools_templates/)
+清单的价值在于减少遗漏，而不是替代判断。每个项目可先复制适合自己的部分，按阶段执行并记录未通过项的原因；高风险项（支付、密钥、合规、抓取）在未解决前不要上线。每次复盘更新清单，把踩过的坑沉淀成新的检查项。
 
+**相关阅读**
+
+- [2026 年海外独立产品案例矩阵：增长、留存与变现的可复用结论](/post/2026/12/seo_overseas_handbook_31_2026_case_matrix/)
+- [SEO 出海工具、模板与命令速查手册](/post/2026/12/seo_overseas_handbook_appendix_b_tools_templates/)

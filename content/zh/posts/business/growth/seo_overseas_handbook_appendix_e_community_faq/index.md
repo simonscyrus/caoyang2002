@@ -1,5 +1,5 @@
 +++
-title = "附录 E：社群高频问答"
+title = "SEO 出海实战问答：canonical、收录、外链、AdSense 与多语言"
 date = 2026-12-24T05:18:00+08:00
 draft = false
 author = "simons"
@@ -25,7 +25,9 @@ codeRunners = false
 aliases = []
 +++
 
-> 从 2026 年社群聊天/每日总结中提炼的高频问题，答案为本书方法下的通用建议；具体站点要结合数据与政策判断。
+本文整理了 SEO 出海实践中最高频的 28 个问题，覆盖 canonical、Bing 收录、页面发布节奏、API 成本、AdSense、品牌词、外链、DR、多语言、多站、域名迁移、Cloudflare 部署与域名邮箱等真实运营场景，并给出通用判断建议。
+
+> 从 2026 年社群聊天/每日总结中提炼的高频问题，答案为这套方法下的通用建议；具体站点要结合数据与政策判断。
 
 ## 1. 多个页面 canonical 指向同一个代表页，可以吗？
 
@@ -142,7 +144,11 @@ DR 是第三方指标，不是排名直接因素。先做可被引用内容（�
 
 Cloudflare Email Routing 适合收信转发；发信需要 SMTP 服务（Zoho/Resend 等）。飞书有免费档但看条款。支付审核更看重 `support@域名` 可达与真实响应。
 
----
+## 小结
 
-上一篇：[附录 D：来源、方法与限制](/post/2026/12/seo_overseas_handbook_appendix_d_sources/) ｜ 下一篇：[附录 F：视频转写进度](/post/2026/12/seo_overseas_handbook_appendix_f_transcripts/)
+这些问题没有脱离具体项目的“标准答案”，本文给出的是通用判断框架：先看意图、数据和风险，再决定改什么。遇到新问题时，记录证据（GSC、日志、页面、支付记录）与时间线，按“假设—修改—观察—复盘”的方式验证；具体站点始终要结合自己的数据与最新平台政策判断。
 
+**相关阅读**
+
+- [SEO 出海方法的数据来源、研究流程与局限性说明](/post/2026/12/seo_overseas_handbook_appendix_d_sources/)
+- [SEO 研究中的视频转写：进度、方法与使用限制](/post/2026/12/seo_overseas_handbook_appendix_f_transcripts/)

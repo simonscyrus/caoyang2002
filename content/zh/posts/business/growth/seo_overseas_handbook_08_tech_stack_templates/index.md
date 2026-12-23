@@ -1,5 +1,5 @@
 +++
-title = "8. 技术栈、模板与四次对话"
+title = "AI 建站技术栈与模板选择：用四次对话完成产品开发"
 date = 2026-12-24T06:14:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "技术栈", "Starter Kit", "独立开发"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "海外工具站应该用什么技术栈和 Starter Kit？本章对比默认技术栈与常见模板，讲解用四次 AI 对话完成需求文档、设计、开发和上线的方法，以及在模板选择、依赖和部署上要避免的坑。"
-summary = "海外工具站应该用什么技术栈和 Starter Kit？本章对比默认技术栈与常见模板，讲解用四次 AI 对话完成需求文档、设计、开发和上线的方法，以及在模板选择、依赖和部署上要避免的坑。"
+description = "海外工具站应该用什么技术栈和 Starter Kit？本文对比默认技术栈与常见模板，讲解用四次 AI 对话完成需求文档、设计、开发和上线的方法，以及在模板选择、依赖和部署上要避免的坑。"
+summary = "海外工具站应该用什么技术栈和 Starter Kit？本文对比默认技术栈与常见模板，讲解用四次 AI 对话完成需求文档、设计、开发和上线的方法，以及在模板选择、依赖和部署上要避免的坑。"
 keywords = ["技术栈", "Starter Kit", "Next.js", "AI 编程", "建站"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+从零搭建一个海外工具站，技术栈和 Starter Kit 怎么选？本文给出一套默认技术栈，对比免费与付费模板，并介绍用四次 AI 对话完成需求文档、原型、合并与批量修改的开发方法，附上线前要避开的常见坑。
 
 ## 默认技术栈
 
@@ -80,9 +82,11 @@ aliases = []
 - [ ] 部署脚本与回滚
 - [ ] 安全检查（preflight、密钥白名单）
 
-下一章：上线前检查与支付接入。
+## 小结
 
----
+技术栈和模板的目标是压缩重复劳动，把时间留给核心功能与验证。先用成熟模板跑通一个站，再把导航、支付、政策页、SEO、统计和部署固化成自己的模板；每多做一个站，只改核心功能、文案和关键配置。
 
-上一篇：[7. 30 天闭环 SOP](/post/2026/12/seo_overseas_handbook_07_30_day_sop/) ｜ 下一篇：[9. 上线前检查与支付接入](/post/2026/12/seo_overseas_handbook_09_launch_checklist_payments/)
+**相关阅读**
 
+- [独立开发 30 天上线 SOP：从需求验证到第一笔收入的完整闭环](/post/2026/12/seo_overseas_handbook_07_30_day_sop/)
+- [海外工具站上线前检查清单：域名、支付接入、安全与 Go/No-Go](/post/2026/12/seo_overseas_handbook_09_launch_checklist_payments/)

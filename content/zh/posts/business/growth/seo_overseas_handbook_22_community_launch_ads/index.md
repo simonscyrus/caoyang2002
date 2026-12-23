@@ -1,5 +1,5 @@
 +++
-title = "22. 社区、产品发布与小预算投放"
+title = "海外冷启动渠道实操：Product Hunt、Reddit、X 与小预算投放"
 date = 2026-12-24T05:46:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "社区运营", "产品发布", "投放"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "新站冷启动可以借力的社区与发布渠道：Product Hunt、Reddit、X/Twitter、Discord、AI 导航站，以及小预算广告投放。本章告诉你每个渠道怎么用、适合什么阶段，以及哪些早期信号值得持续投入。"
-summary = "新站冷启动可以借力的社区与发布渠道：Product Hunt、Reddit、X/Twitter、Discord、AI 导航站，以及小预算广告投放。本章告诉你每个渠道怎么用、适合什么阶段，以及哪些早期信号值得持续投入。"
+description = "新站冷启动可以借力的社区与发布渠道：Product Hunt、Reddit、X/Twitter、Discord、AI 导航站，以及小预算广告投放。本文告诉你每个渠道怎么用、适合什么阶段，以及哪些早期信号值得持续投入。"
+summary = "新站冷启动可以借力的社区与发布渠道：Product Hunt、Reddit、X/Twitter、Discord、AI 导航站，以及小预算广告投放。本文告诉你每个渠道怎么用、适合什么阶段，以及哪些早期信号值得持续投入。"
 keywords = ["Product Hunt", "Reddit", "X", "导航站", "投放", "冷启动"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+不靠大预算，新站也能通过社区、产品发布和小额投放获得第一批用户。本文整理了 Product Hunt、Reddit、X/Twitter、Discord 与 AI 导航站的具体用法，以及小预算广告的验证方法、止损规则和各渠道值得关注的早期信号。
 
 ## Product Hunt
 
@@ -78,9 +80,11 @@ aliases = []
 | KOL | 评论问链接/价格/教程 |
 | 平台市场 | 安装、试用、付费 |
 
-下一章：AdSense。
+## 小结
 
----
+社区与小预算投放的首要目标是学习，而不是立刻规模化：记录每个渠道带来的访问、注册、付费与外链，找出哪个渠道真正匹配产品。先在一个社区持续贡献价值，再用小额广告验证关键词与落地页；所有投放都先算 CAC 上限与回本周期，没有转化先改页面和 offer，而不是加预算。
 
-上一篇：[21. 外链质量、平台与 70 天节奏](/post/2026/12/seo_overseas_handbook_21_backlink_quality_70_days/) ｜ 下一篇：[23. AdSense 过审与广告优化](/post/2026/12/seo_overseas_handbook_23_adsense_approval_optimization/)
+**相关阅读**
 
+- [SEO 外链建设指南：质量判断、发布平台与 70 天节奏](/post/2026/12/seo_overseas_handbook_21_backlink_quality_70_days/)
+- [Google AdSense 过审指南：前置条件、检查项与广告优化](/post/2026/12/seo_overseas_handbook_23_adsense_approval_optimization/)

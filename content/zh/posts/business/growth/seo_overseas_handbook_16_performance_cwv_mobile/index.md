@@ -1,5 +1,5 @@
 +++
-title = "16. 性能、Core Web Vitals 与移动端"
+title = "Core Web Vitals 优化指南：LCP、CLS、INP 与移动端体验"
 date = 2026-12-24T05:58:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "Core Web Vitals", "性能优化", "移动端"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "体验指标直接影响排名与转化。本章给出 LCP、CLS、INP 的目标值与优化方法，讲解移动端适配、PageSpeed Insights 与 CrUX 的测量口径，并给出从高收益到低成本的性能优化顺序。"
-summary = "体验指标直接影响排名与转化。本章给出 LCP、CLS、INP 的目标值与优化方法，讲解移动端适配、PageSpeed Insights 与 CrUX 的测量口径，并给出从高收益到低成本的性能优化顺序。"
+description = "体验指标直接影响排名与转化。本文给出 LCP、CLS、INP 的目标值与优化方法，讲解移动端适配、PageSpeed Insights 与 CrUX 的测量口径，并给出从高收益到低成本的性能优化顺序。"
+summary = "体验指标直接影响排名与转化。本文给出 LCP、CLS、INP 的目标值与优化方法，讲解移动端适配、PageSpeed Insights 与 CrUX 的测量口径，并给出从高收益到低成本的性能优化顺序。"
 keywords = ["Core Web Vitals", "LCP", "CLS", "INP", "性能优化", "PSI"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+页面速度与体验指标会影响排名和转化。本文给出 LCP、CLS、INP 以及首屏 JS、图片体积的目标值，逐项讲解 LCP、CLS、INP 的优化方法、移动端注意事项、PSI/CrUX 的测量口径，以及从高收益到低成本的优化顺序。
 
 ## 目标
 
@@ -81,9 +83,11 @@ seo psi --file lighthouse.json --out research/psi
 4. 每次只改一类，重跑对比；
 5. 不为分数牺牲内容与转化。
 
-下一章：GSC 诊断与页面质量门禁。
+## 小结
 
----
+Core Web Vitals 优化要抓主要矛盾：先修首屏 LCP 资源，再处理字体/图片尺寸导致的 CLS，最后拆分长任务优化 INP。每次只改一类并重跑对比，用真实用户数据（CrUX/GSC）判断效果；不要为了 Lighthouse 满分牺牲内容可读性和转化率。
 
-上一篇：[15. 抓取、索引与站点结构](/post/2026/12/seo_overseas_handbook_15_crawling_indexing_site_structure/) ｜ 下一篇：[17. GSC 三级诊断与页面质量门禁](/post/2026/12/seo_overseas_handbook_17_gsc_diagnostics_quality_gate/)
+**相关阅读**
 
+- [抓取、索引与站点结构：技术 SEO 排查指南](/post/2026/12/seo_overseas_handbook_15_crawling_indexing_site_structure/)
+- [Google Search Console 诊断指南：机会词、掉量排查与页面质量门禁](/post/2026/12/seo_overseas_handbook_17_gsc_diagnostics_quality_gate/)

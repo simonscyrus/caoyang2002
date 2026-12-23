@@ -1,5 +1,5 @@
 +++
-title = "25. 定价、结账与转化"
+title = "SaaS 定价与结账转化：三档定价、Pricing 页与 A/B 测试"
 date = 2026-12-24T05:40:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "定价", "转化率", "变现"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "定价页和结账流程直接决定收入。本章讲三档定价结构、Pricing 页信息结构、转化漏斗如何逐段优化、A/B 测试怎么做、用户分层与价格敏感度，以及结账未接好时的 early-access 处理方式。"
-summary = "定价页和结账流程直接决定收入。本章讲三档定价结构、Pricing 页信息结构、转化漏斗如何逐段优化、A/B 测试怎么做、用户分层与价格敏感度，以及结账未接好时的 early-access 处理方式。"
+description = "定价页和结账流程直接决定收入。本文讲三档定价结构、Pricing 页信息结构、转化漏斗如何逐段优化、A/B 测试怎么做、用户分层与价格敏感度，以及结账未接好时的 early-access 处理方式。"
+summary = "定价页和结账流程直接决定收入。本文讲三档定价结构、Pricing 页信息结构、转化漏斗如何逐段优化、A/B 测试怎么做、用户分层与价格敏感度，以及结账未接好时的 early-access 处理方式。"
 keywords = ["定价", "结账", "转化率", "A/B 测试", "SaaS"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+定价页和结账流程直接决定用户会不会掏钱。本文讲解 SaaS 工具的三档定价结构、Pricing 页应包含的信息、从曝光到续费的完整转化漏斗、每段流失的排查方法、A/B 测试原则与用户分层，并提醒结账未接好时的正确做法。
 
 ## 三档结构
 
@@ -80,9 +82,11 @@ FAQ：账号、退款/取消、续费价、AI 额度、发票/税费
 
 按页面类型、国家、新老客、渠道、设备分层。警惕辛普森悖论：教程流量占比上升拉低大盘转化，不代表单页变差。
 
-下一章：漏斗、分层与辛普森悖论。
+## 小结
 
----
+好的定价不是越低越好，而是让用户一眼看懂“免费能做什么、付费解锁什么、哪个档位适合自己”。先用三档结构覆盖个人与团队需求，再沿着访问、使用、付费、续费逐段找最大流失点；每次只改一个变量并跑满观察周期，用总收入而不是单一转化率判断效果。
 
-上一篇：[24. 订阅、支付与风控](/post/2026/12/seo_overseas_handbook_24_subscription_payments_risk/) ｜ 下一篇：[26. 漏斗、分层与辛普森悖论](/post/2026/12/seo_overseas_handbook_26_funnel_segmentation_simpson/)
+**相关阅读**
 
+- [海外工具站订阅与支付：通道选择、测试、风控与账号隔离](/post/2026/12/seo_overseas_handbook_24_subscription_payments_risk/)
+- [转化漏斗与分层分析：避开辛普森悖论的数据复盘方法](/post/2026/12/seo_overseas_handbook_26_funnel_segmentation_simpson/)

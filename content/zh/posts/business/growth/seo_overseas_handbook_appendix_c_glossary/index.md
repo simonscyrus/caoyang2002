@@ -1,5 +1,5 @@
 +++
-title = "附录 C：术语表"
+title = "SEO 与 GEO 术语表：关键词、技术、外链与变现名词速查"
 date = 2026-12-24T05:22:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "术语表", "GEO", "出海"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "SEO 与 GEO 常用术语速查表：收录关键词研究、技术 SEO、内容、外链、变现与 AI 搜索相关名词，用简明定义帮助新手建立共同语言，阅读全书或排查站点问题时随时查阅。"
-summary = "SEO 与 GEO 常用术语速查表：收录关键词研究、技术 SEO、内容、外链、变现与 AI 搜索相关名词，用简明定义帮助新手建立共同语言，阅读全书或排查站点问题时随时查阅。"
+description = "SEO 与 GEO 常用术语速查表：收录关键词研究、技术 SEO、内容、外链、变现与 AI 搜索相关名词，用简明定义帮助新手建立共同语言，阅读文章或排查站点问题时随时查阅。"
+summary = "SEO 与 GEO 常用术语速查表：收录关键词研究、技术 SEO、内容、外链、变现与 AI 搜索相关名词，用简明定义帮助新手建立共同语言，阅读文章或排查站点问题时随时查阅。"
 keywords = ["SEO 术语", "GEO", "关键词", "技术 SEO", "术语表"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+这是一份 SEO、GEO 与海外工具站运营常用术语表，覆盖关键词研究、技术 SEO、内容质量、外链、广告变现、订阅支付、数据分析与 AI 搜索等核心概念，适合作为阅读和排查问题时的快速查询表。
 
 | 术语 | 解释 |
 | --- | --- |
@@ -88,7 +90,11 @@ aliases = []
 | CrUX | Chrome 真实用户性能数据 |
 | PSI | PageSpeed Insights |
 
----
+## 小结
 
-上一篇：[附录 B：工具、模板与命令](/post/2026/12/seo_overseas_handbook_appendix_b_tools_templates/) ｜ 下一篇：[附录 D：来源、方法与限制](/post/2026/12/seo_overseas_handbook_appendix_d_sources/)
+术语表不是背单词用的，而是帮助团队在同一个语境里讨论问题：遇到指标、技术或平台规则时先确认定义与口径，再对比数据和做决策。收藏本文，在写需求文档、看 GSC 报告、配置结构化数据或复盘广告收入时随时查阅。
 
+**相关阅读**
+
+- [SEO 出海工具、模板与命令速查手册](/post/2026/12/seo_overseas_handbook_appendix_b_tools_templates/)
+- [SEO 出海方法的数据来源、研究流程与局限性说明](/post/2026/12/seo_overseas_handbook_appendix_d_sources/)

@@ -1,5 +1,5 @@
 +++
-title = "14. 程序化页面与新词"
+title = "程序化 SEO 与新词机会：安全边界、规模门禁与上页节奏"
 date = 2026-12-24T06:02:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "程序化 SEO", "新词", "出海"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "程序化 SEO 和新词机会应该怎么做？本章讲新词窗口、程序化页面的安全边界与规模门禁、低 KD 多内页策略、游戏站玩法、新站上页节奏，以及避免被判定为垃圾页面的检查清单。"
-summary = "程序化 SEO 和新词机会应该怎么做？本章讲新词窗口、程序化页面的安全边界与规模门禁、低 KD 多内页策略、游戏站玩法、新站上页节奏，以及避免被判定为垃圾页面的检查清单。"
+description = "程序化 SEO 和新词机会应该怎么做？本文讲新词窗口、程序化页面的安全边界与规模门禁、低 KD 多内页策略、游戏站玩法、新站上页节奏，以及避免被判定为垃圾页面的检查清单。"
+summary = "程序化 SEO 和新词机会应该怎么做？本文讲新词窗口、程序化页面的安全边界与规模门禁、低 KD 多内页策略、游戏站玩法、新站上页节奏，以及避免被判定为垃圾页面的检查清单。"
 keywords = ["程序化 SEO", "新词", "低 KD", "游戏站", "收录"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+程序化 SEO 和新词机会能带来规模流量，但做错也会把站带进垃圾页面泥潭。本文讲解新词窗口的识别、程序化页面的安全边界与规模门禁、低 KD 多内页策略、游戏站玩法、新站上页节奏，以及必须逐项检查的发布清单。
 
 ## 新词窗口
 
@@ -77,7 +79,11 @@ aliases = []
 - [ ] 游戏站有非官方声明，无版权/品牌混淆
 - [ ] 用 GSC 曝光决定扩/停
 
----
+## 小结
 
-上一篇：[13. 多语言与本地化](/post/2026/12/seo_overseas_handbook_13_multilingual_localization/) ｜ 下一篇：[15. 抓取、索引与站点结构](/post/2026/12/seo_overseas_handbook_15_crawling_indexing_site_structure/)
+程序化页面只有在“真实搜索需求 × 独特价值 × 可维护数据”三者同时成立时才值得做。先做 10–50 页小规模测试，用 GSC 曝光决定扩展或停止；每页都要有真实意图、独特数据或结果，不合格页面先 noindex，不要用数量赌收录。
 
+**相关阅读**
+
+- [多语言 SEO 与本地化实战：URL 结构、hreflang、RTL 与本地关键词](/post/2026/12/seo_overseas_handbook_13_multilingual_localization/)
+- [抓取、索引与站点结构：技术 SEO 排查指南](/post/2026/12/seo_overseas_handbook_15_crawling_indexing_site_structure/)

@@ -1,5 +1,5 @@
 +++
-title = "13. 多语言与本地化"
+title = "多语言 SEO 与本地化实战：URL 结构、hreflang、RTL 与本地关键词"
 date = 2026-12-24T06:04:00+08:00
 draft = false
 author = "simons"
@@ -10,8 +10,8 @@ tags = ["SEO", "多语言", "本地化", "出海"]
 series = "SEO 出海手册"
 weight = 0
 
-description = "多语言不是把英文一键翻译成十种语言。本章讲如何验证目标市场、设计多语言 URL 结构、服务端输出 lang 与 dir、处理 RTL 与本地关键词，并列出常见坑与上线检查清单。"
-summary = "多语言不是把英文一键翻译成十种语言。本章讲如何验证目标市场、设计多语言 URL 结构、服务端输出 lang 与 dir、处理 RTL 与本地关键词，并列出常见坑与上线检查清单。"
+description = "多语言不是把英文一键翻译成十种语言。本文讲如何验证目标市场、设计多语言 URL 结构、服务端输出 lang 与 dir、处理 RTL 与本地关键词，并列出常见坑与上线检查清单。"
+summary = "多语言不是把英文一键翻译成十种语言。本文讲如何验证目标市场、设计多语言 URL 结构、服务端输出 lang 与 dir、处理 RTL 与本地关键词，并列出常见坑与上线检查清单。"
 keywords = ["多语言", "hreflang", "本地化", "RTL", "SEO"]
 cover = ""
 image = ""
@@ -24,6 +24,8 @@ codeRunners = false
 
 aliases = []
 +++
+
+多语言不是把英文一键翻译成十种语言。本文讲清多语言 SEO 的正确顺序：先验证市场与当地搜索词，再用子目录组织语言页、服务端输出 lang 与 dir、正确配置 canonical 和 hreflang，并处理 RTL、机翻与内容审校等常见坑。
 
 ## 先验证，再翻译
 
@@ -69,7 +71,11 @@ aliases = []
 - [ ] 移动端/RTL 实机检查
 - [ ] GSC 分语言看曝光/点击
 
----
+## 小结
 
-上一篇：[12. 结构化数据与富媒体结果](/post/2026/12/seo_overseas_handbook_12_structured_data/) ｜ 下一篇：[14. 程序化页面与新词](/post/2026/12/seo_overseas_handbook_14_programmatic_pages_new_terms/)
+多语言扩展要稳不要快：一次只上 1–2 种语言，等 GSC 有收录与曝光后再继续。每种语言都用当地 SERP、关键词工具和母语审校验证；上线前检查 lang/dir、canonical、hreflang 与 sitemap alternates，别让新语言页成为批量低质页面。
 
+**相关阅读**
+
+- [结构化数据与富媒体结果：Schema.org、JSON-LD 与 GEO 的关系](/post/2026/12/seo_overseas_handbook_12_structured_data/)
+- [程序化 SEO 与新词机会：安全边界、规模门禁与上页节奏](/post/2026/12/seo_overseas_handbook_14_programmatic_pages_new_terms/)
