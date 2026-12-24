@@ -101,4 +101,3 @@ aliases = []
 - [SEO 与 GEO 术语表：关键词、技术、外链与变现名词速查](/post/2026/12/seo_overseas_handbook_appendix_c_glossary/)
 - [SEO 出海方法的数据来源、研究流程与局限性说明](/post/2026/12/seo_overseas_handbook_appendix_d_sources/)
 - [SEO 出海实战问答：canonical、收录、外链、AdSense 与多语言](/post/2026/12/seo_overseas_handbook_appendix_e_community_faq/)
-- [SEO 研究中的视频转写：进度、方法与使用限制](/post/2026/12/seo_overseas_handbook_appendix_f_transcripts/)
