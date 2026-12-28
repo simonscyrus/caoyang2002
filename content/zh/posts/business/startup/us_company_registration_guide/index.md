@@ -138,7 +138,11 @@ aliases = []
 
 ![添加完公司之后，会进到Hire Us页面，这里列了一堆服务。找到Registered Agent Services（…](images/us_company_registration_guide-12.webp 'CAPTION="none" STYLE="shadow"')
 
-接下来会看到一些推荐服务，比如EIN（税号）申请、邮件扫描服务、39美元公司注册等。这里先别急着加，直接点击Checkout去结账。EIN后面可以自己免费申请，不用花这200美元。
+如果一开始就确定要注册美国公司，也可以直接购买 Northwest 的公司注册套餐：39 美元 Business Formation（企业成立）+ 103 美元怀俄明州政府费用，免费包含一年注册代理服务，总计 142 美元，比先单独买 125 美元代理再补 17 美元差价更省事。结账页的 Renewal Service 是年度续订报告服务（100 美元 + 州政府费用），可按需开启或关闭。
+
+![Northwest 公司注册套餐结账页：39 美元企业成立 + 103 美元怀俄明州政府费用，含一年注册代理服务，总计 142 美元](images/us_company_registration_guide-44.webp 'CAPTION="none" STYLE="shadow"')
+
+接下来会看到一些推荐服务，比如EIN（税号）申请、邮件扫描服务、39美元公司注册等。如果只是先买注册代理服务，这里先别急着加，直接点击Checkout去结账；EIN后面可以自己免费申请，不用花这200美元。
 
 ![接下来会看到一些推荐服务，比如EIN（税号）申请、邮件扫描服务、39美元公司注册等。这里先别急着加，直接点击Chec…](images/us_company_registration_guide-13.webp 'CAPTION="none" STYLE="shadow"')
 
